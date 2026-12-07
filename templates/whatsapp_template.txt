@@ -4,4 +4,3 @@ Segue os valores referentes às despesas do rateio no mês de *{{ mes }}*.
 
 💰 *Valor:* R$ {{ "%.2f"|format(valor) }}
 🔑 *Código PIX (copia e cola):*
-{{ codigo_pix }}

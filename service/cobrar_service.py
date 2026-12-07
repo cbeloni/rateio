@@ -162,7 +162,6 @@ def _enviar_whatsapp(cobranca) -> bool:
         "cota": cobranca.cota,
         "mes": cobranca.mes,
         "valor": cobranca.valor,
-        "codigo_pix": cobranca.brcode,
     }
     body = templates.env.get_template("whatsapp_template.txt").render(**context)
     logger.info(
